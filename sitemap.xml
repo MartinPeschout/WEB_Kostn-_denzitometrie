@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  
+  <!-- Homepage -->
+  <url>
+    <loc>https://denzicare.cz/</loc>
+    <lastmod>2024-10-20T14:30:00+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  
+  <!-- Main Services Pages -->
+  <url>
+    <loc>https://denzicare.cz/o-vysetreni.html</loc>
+    <lastmod>2024-10-20T14:30:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <url>
+    <loc>https://denzicare.cz/pro-pacienty.html</loc>
+    <lastmod>2024-10-20T14:30:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <url>
+    <loc>https://denzicare.cz/pro-lekare.html</loc>
+    <lastmod>2024-10-20T14:30:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://denzicare.cz/cenik.html</loc>
+    <lastmod>2024-10-20T14:30:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Booking System -->
+  <url>
+    <loc>https://denzicare.cz/objednani.html</loc>
+    <lastmod>2024-10-20T14:30:00+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <!-- Blog -->
+  <url>
+    <loc>https://denzicare.cz/blog.html</loc>
+    <lastmod>2024-10-20T14:30:00+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Blog Posts -->
+  <url>
+    <loc>https://denzicare.cz/blog/5-potravin-bohatych-na-vapnik.html</loc>
+    <lastmod>2024-10-15T10:00:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://denzicare.cz/img/blog/vapnik-potraviny.jpg</image:loc>
+      <image:title>5 potravin bohatých na vápník pro zdravé kosti</image:title>
+      <image:caption>Nejlepší přírodní zdroje vápníku pro zdraví kostí</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://denzicare.cz/blog/cviceni-prevence-osteoporoza-menopauza.html</loc>
+    <lastmod>2024-10-10T08:30:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://denzicare.cz/img/blog/cviceni-zeny.jpg</image:loc>
+      <image:title>Cvičení pro prevenci osteoporózy po menopauze</image:title>
+      <image:caption>Bezpečné a efektivní cviky pro ženy 50+</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://denzicare.cz/blog/dexa-scan-vs-ostatni-metody.html</loc>
+    <lastmod>2024-10-05T14:00:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://denzicare.cz/img/blog/dexa-scanner.jpg</image:loc>
+      <image:title>DEXA scan vs. ostatní metody měření kostní hustoty</image:title>
+      <image:caption>Srovnání metod diagnostiky osteoporózy</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://denzicare.cz/blog/vitamin-d-zdravi-kosti-davkovani.html</loc>
+    <lastmod>2024-09-28T09:15:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://denzicare.cz/img/blog/vitamin-d-slunce.jpg</image:loc>
+      <image:title>Vitamin D a zdraví kostí: Kolik potřebujeme?</image:title>
+      <image:caption>Komplexní průvodce vitaminem D pro zdraví kostí</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://denzicare.cz/blog/osteoporoza-u-muzu-opomijena-riziko.html</loc>
+    <lastmod>2024-09-20T11:45:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://denzicare.cz/img/blog/muzi-osteoporoza.jpg</image:loc>
+      <image:title>Osteoporóza u mužů: Opomíjené riziko</image:title>
+      <image:caption>Prevence a diagnostika osteoporózy u mužské populace</image:caption>
+    </image:image>
+  </url>
+  
+  <!-- About Us -->
+  <url>
+    <loc>https://denzicare.cz/o-nas.html</loc>
+    <lastmod>2024-10-20T14:30:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <!-- Contact -->
+  <url>
+    <loc>https://denzicare.cz/kontakt.html</loc>
+    <lastmod>2024-10-20T14:30:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Legal Pages -->
+  <url>
+    <loc>https://denzicare.cz/gdpr.html</loc>
+    <lastmod>2024-10-20T14:30:00+01:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  
+  <url>
+    <loc>https://denzicare.cz/podminky.html</loc>
+    <lastmod>2024-10-20T14:30:00+01:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  
+  <!-- Sitemap HTML -->
+  <url>
+    <loc>https://denzicare.cz/sitemap.html</loc>
+    <lastmod>2024-10-20T14:30:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  
+</urlset>

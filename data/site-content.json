@@ -1,0 +1,387 @@
+{
+  "siteInfo": {
+    "name": "DenziCare",
+    "tagline": "Centrum kostní denzitometrie",
+    "description": "Moderní centrum kostní denzitometrie s lidským přístupem. Vaše zdraví je naší prioritou.",
+    "address": {
+      "street": "Adresa 123",
+      "city": "Jihlava",
+      "postalCode": "586 01",
+      "region": "Vysočina",
+      "country": "Česká republika"
+    },
+    "contact": {
+      "phone": "+420 567 123 456",
+      "email": "info@denzicare.cz",
+      "emergencyPhone": "+420 567 123 999"
+    },
+    "hours": {
+      "monday": "07:00-17:00",
+      "tuesday": "07:00-17:00",
+      "wednesday": "07:00-17:00",
+      "thursday": "07:00-17:00",
+      "friday": "07:00-17:00",
+      "saturday": "Zavřeno",
+      "sunday": "Zavřeno"
+    },
+    "social": {
+      "facebook": "https://facebook.com/denzicare",
+      "instagram": "https://instagram.com/denzicare",
+      "linkedin": "https://linkedin.com/company/denzicare"
+    }
+  },
+  "services": {
+    "dexa-basic": {
+      "name": "DEXA scan - základní",
+      "shortName": "DEXA základní",
+      "description": "Přesné měření hustoty kostní tkáně páteře a kyčlí pomocí nejmodernější dual-energy technologie",
+      "detailedDescription": "Základní DEXA vyšetření se zaměřuje na nejdůležitější místa - bederní páteř a proximální femur (kyčel). Vyšetření je rychlé, bezpečné a poskytuje přesné informace o stavu vašich kostí.",
+      "duration": 15,
+      "price": 1200,
+      "currency": "Kč",
+      "includes": [
+        "Měření bederní páteře",
+        "Měření kyčelních kloubů",
+        "Vyhodnocení T-score a Z-score",
+        "Písemný posudek",
+        "Konzultace výsledků"
+      ],
+      "preparation": [
+        "Neužívejte vápník 24 hodin před vyšetřením",
+        "Oblečte se pohodlně bez kovových částí",
+        "Přineste předchozí vyšetření (pokud máte)",
+        "Dostavte se 15 minut před termínem"
+      ],
+      "contraindications": [
+        "Těhotenství",
+        "Nedávné CT nebo rtg s kontrastní látkou",
+        "Nemožnost ležet nehybně 15 minut"
+      ],
+      "suitable": [
+        "Ženy po menopauze",
+        "Muži nad 70 let",
+        "Pacienti s rizikovými faktory",
+        "Kontrola léčby osteoporózy"
+      ]
+    },
+    "dexa-full": {
+      "name": "DEXA scan - celotělový",
+      "shortName": "DEXA kompletní",
+      "description": "Komplexní vyšetření kostní hustoty celého těla včetně analýzy tělesného složení",
+      "detailedDescription": "Rozšířené DEXA vyšetření zahrnuje kromě standardních míst také analýzu celého skeletu a tělesného složení - poměr tuku, svalové hmoty a kostní tkáně.",
+      "duration": 25,
+      "price": 1800,
+      "currency": "Kč",
+      "includes": [
+        "Vše ze základního vyšetření",
+        "Celotělové skenování",
+        "Analýza tělesného složení",
+        "Měření tuku a svalové hmoty",
+        "Detailní zdravotní posudek",
+        "Nutriční doporučení"
+      ],
+      "preparation": [
+        "Neužívejte vápník 24 hodin před vyšetřením",
+        "Oblečte se pohodlně bez kovových částí",
+        "Nepijte velké množství tekutin před vyšetřením",
+        "Dostavte se 15 minut před termínem"
+      ],
+      "contraindications": [
+        "Těhotenství",
+        "Nedávné CT nebo rtg s kontrastní látkou",
+        "Nemožnost ležet nehybně 25 minut",
+        "Tělesná hmotnost nad 120 kg"
+      ],
+      "suitable": [
+        "Sportovci a aktivní lidé",
+        "Pacienti s poruchami výživy",
+        "Sledování změn tělesného složení",
+        "Komplexní zdravotní check-up"
+      ]
+    },
+    "consultation": {
+      "name": "Lékařská konzultace",
+      "shortName": "Konzultace",
+      "description": "Odborná konzultace s lékařem specialistou včetně interpretace výsledků a doporučení další léčby",
+      "detailedDescription": "Podrobná konzultace s odborným lékařem, který vám vysvětlí výsledky vyšetření, posoudí vaše riziko a navrhne individuální plán prevence nebo léčby.",
+      "duration": 30,
+      "price": 1000,
+      "currency": "Kč",
+      "includes": [
+        "Konzultace s odborným lékařem",
+        "Interpretace výsledků DEXA",
+        "Posouzení rizikových faktorů",
+        "Individuální plán léčby/prevence",
+        "Doporučení životního stylu",
+        "Písemné souhrn doporučení"
+      ],
+      "preparation": [
+        "Přineste aktuální výsledky DEXA",
+        "Seznam užívaných léků",
+        "Předchozí lékařské zprávy",
+        "Připravte si otázky"
+      ],
+      "suitable": [
+        "Po DEXA vyšetření",
+        "Při abnormálních nálezech",
+        "Plánování léčby osteoporózy",
+        "Druhý odborný názor",
+        "Prevence osteoporózy"
+      ]
+    },
+    "package": {
+      "name": "Kompletní balíček",
+      "shortName": "Balíček PREMIUM",
+      "description": "Nejvýhodnější kombinace - DEXA scan + odborná konzultace + individuální doporučení",
+      "detailedDescription": "Kompletní péče zahrnující vyšetření, odbornou interpretaci a personalizovaný plán zdraví kostí. Ideální volba pro komplexní posouzení stavu kostí.",
+      "duration": 45,
+      "price": 2500,
+      "originalPrice": 3000,
+      "savings": 500,
+      "currency": "Kč",
+      "includes": [
+        "DEXA scan základní",
+        "30minutová lékařská konzultace",
+        "Interpretace všech výsledků",
+        "Individuální plán zdraví kostí",
+        "Nutriční doporučení",
+        "Cvičební program",
+        "6měsíční e-mailová podpora",
+        "Sleva 20% na kontrolní vyšetření"
+      ],
+      "preparation": [
+        "Vše jako u DEXA vyšetření",
+        "Seznam užívaných léků a doplňků",
+        "Rodinná anamnéza",
+        "Dotazy k životnímu stylu"
+      ],
+      "popular": true,
+      "suitable": [
+        "První vyšetření kostí",
+        "Komplexní preventivní péče",
+        "Po menopauze nebo andropauze",
+        "Rodinná predispozice k osteoporóze",
+        "Optimalizace zdraví kostí"
+      ]
+    }
+  },
+  "pricingInfo": {
+    "note": "Všechny ceny jsou uvedeny včetně DPH",
+    "insurance": {
+      "covered": [
+        {
+          "company": "VZP (111)",
+          "conditions": "Při splnění indikačních kritérií",
+          "coverage": "100%"
+        },
+        {
+          "company": "ČPZP (201)",
+          "conditions": "S doporučením lékaře",
+          "coverage": "100%"
+        },
+        {
+          "company": "ČOZP (205)",
+          "conditions": "Dle indikací pojišťovny",
+          "coverage": "100%"
+        }
+      ],
+      "selfPay": {
+        "note": "Pro samoplátce jsou k dispozici všechny služby bez čekání",
+        "discounts": [
+          {
+            "condition": "Studenti a senioři 65+",
+            "discount": "10%"
+          },
+          {
+            "condition": "Opakované vyšetření do 12 měsíců",
+            "discount": "15%"
+          }
+        ]
+      }
+    }
+  },
+  "team": [
+    {
+      "id": 1,
+      "name": "MUDr. Jana Nováková",
+      "position": "Vedoucí lékařka, specialistka na osteologii",
+      "qualifications": [
+        "Specializace v interní medicíně",
+        "Certifikát ISCD pro DEXA",
+        "15 let praxe v osteologii"
+      ],
+      "bio": "Dlouholetá specialistka na onemocnění kostí s mezinárodní certifikací. Pravidelně se účastní odborných konferencí a školení.",
+      "image": "img/team/dr-novakova.jpg",
+      "phone": "+420 567 123 457",
+      "email": "novakova@denzicare.cz"
+    },
+    {
+      "id": 2,
+      "name": "Bc. Petra Svobodová",
+      "position": "Radiologický asistent, DEXA specialista",
+      "qualifications": [
+        "Radiologický asistent",
+        "Certifikace DEXA technologie",
+        "8 let praxe v denzitometrii"
+      ],
+      "bio": "Zkušená radiologická asistentka specializující se na DEXA vyšetření. Zajišťuje komfort a bezpečnost všech pacientů.",
+      "image": "img/team/bc-svobodova.jpg",
+      "phone": "+420 567 123 458",
+      "email": "svobodova@denzicare.cz"
+    }
+  ],
+  "equipment": {
+    "scanner": {
+      "brand": "Hologic",
+      "model": "Horizon DXA",
+      "year": "2023",
+      "features": [
+        "Nejpřesnější měření na trhu",
+        "Minimální radiační zátěž",
+        "Rychlé skenování",
+        "Analýza tělesného složení",
+        "Pediatrické protokoly"
+      ],
+      "specifications": {
+        "precision": "< 1% CV",
+        "scanTime": "10-30 sekund na oblast",
+        "radiation": "< 0.1 mrem",
+        "weightLimit": "120 kg"
+      }
+    },
+    "software": {
+      "name": "APEX Software",
+      "version": "5.6",
+      "features": [
+        "Automatické pozicionování",
+        "Kontrola kvality v reálném čase",
+        "Pokročilé analýzy",
+        "Integration s PACS"
+      ]
+    }
+  },
+  "certifications": [
+    {
+      "name": "ISCD Certifikace",
+      "description": "Mezinárodní společnost pro klinickou denzitometrii",
+      "validUntil": "2025-12-31"
+    },
+    {
+      "name": "ISO 9001:2015",
+      "description": "Systém managementu kvality",
+      "validUntil": "2025-06-30"
+    },
+    {
+      "name": "Akreditace MZ ČR",
+      "description": "Ministerstvo zdravotnictví České republiky",
+      "validUntil": "2025-03-15"
+    }
+  ],
+  "faqs": [
+    {
+      "id": 1,
+      "question": "Jak dlouho trvá DEXA vyšetření?",
+      "answer": "Základní DEXA vyšetření trvá přibližně 15 minut, celotělové vyšetření asi 25 minut. Samotné skenování je velmi rychlé, většinu času zabere pozicionování.",
+      "category": "vyšetření"
+    },
+    {
+      "id": 2,
+      "question": "Je DEXA vyšetření bolestivé?",
+      "answer": "DEXA vyšetření je zcela bezbolestné. Jedinou nepříjemností může být nutnost ležet nehybně po dobu vyšetření.",
+      "category": "vyšetření"
+    },
+    {
+      "id": 3,
+      "question": "Jaká je radiační zátěž při DEXA?",
+      "answer": "DEXA má velmi nízkou radiační zátěž - méně než 0,1 mrem, což je méně než při běžném RTG snímku hrudníku.",
+      "category": "bezpečnost"
+    },
+    {
+      "id": 4,
+      "question": "Musím se nějak připravovat na vyšetření?",
+      "answer": "Neužívejte vápníkové doplňky 24 hodin před vyšetřením a oblečte se pohodlně bez kovových předmětů (zip, knoflíky, šperky).",
+      "category": "příprava"
+    },
+    {
+      "id": 5,
+      "question": "Kdy dostanu výsledky?",
+      "answer": "Předběžné výsledky máte k dispozici ihned po vyšetření. Písemný posudek obdržíte do 24 hodin emailem.",
+      "category": "výsledky"
+    },
+    {
+      "id": 6,
+      "question": "Hradí vyšetření pojišťovna?",
+      "answer": "Při splnění indikačních kritérií (doporučení lékaře, rizikové faktory) hradí vyšetření všechny pojišťovny. Pro samoplátce nabízíme transparentní ceník.",
+      "category": "platba"
+    },
+    {
+      "id": 7,
+      "question": "Jak často se má DEXA opakovat?",
+      "answer": "U zdravých osob každé 2-3 roky, při léčbě osteoporózy každý rok, u rizikových pacientů dle doporučení lékaře.",
+      "category": "prevence"
+    },
+    {
+      "id": 8,
+      "question": "Mohu si přinést doprovod?",
+      "answer": "Ano, doprovod je vítán, zejména u starších pacientů. V prostoru vyšetření může být přítomen jeden doprovod.",
+      "category": "praktické"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Marie K.",
+      "age": 62,
+      "location": "Jihlava",
+      "text": "Velmi profesionální přístup, příjemné prostředí. Vyšetření proběhlo rychle a výsledky jsem měla hned. Doporučuji všem, kdo se bojí 'nemocničního' prostředí.",
+      "rating": 5,
+      "service": "DEXA základní",
+      "date": "2024-10-10"
+    },
+    {
+      "id": 2,
+      "name": "František N.",
+      "age": 58,
+      "location": "Třebíč",
+      "text": "Konečně někdo, kdo dokáže vysvětlit výsledky srozumitelně. Pan doktor si na mě udělal čas a detailně mi vysvětlil, co mám dělat pro zlepšení stavu kostí.",
+      "rating": 5,
+      "service": "Kompletní balíček",
+      "date": "2024-10-05"
+    },
+    {
+      "id": 3,
+      "name": "Jana P.",
+      "age": 45,
+      "location": "Pelhřimov",
+      "text": "Online objednání je fantastické! Vybrala jsem si termín večer doma, ráno mi přišlo potvrzení a odpoledne už jsem byla vyšetřená. Takto by to mělo fungovat všude.",
+      "rating": 5,
+      "service": "DEXA celotělová",
+      "date": "2024-09-28"
+    },
+    {
+      "id": 4,
+      "name": "Pavel H.",
+      "age": 67,
+      "location": "Havlíčkův Brod",
+      "text": "Oceňuji individuální přístup. Nebyl jsem jen číslo, ale cítil jsem se jako skutečný pacient. Výsledky byly vysvětleny tak, že jsem všemu rozuměl.",
+      "rating": 5,
+      "service": "Lékařská konzultace",
+      "date": "2024-09-20"
+    },
+    {
+      "id": 5,
+      "name": "Alena S.",
+      "age": 54,
+      "location": "Jihlava",
+      "text": "Po menopauze jsem se začala zajímat o zdraví kostí. Tady mi poskytli nejen vyšetření, ale i praktické rady pro každodenní život. Cítím se teď mnohem jistěji.",
+      "rating": 5,
+      "service": "Kompletní balíček",
+      "date": "2024-09-15"
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2024-10-20T14:30:00Z",
+    "version": "1.0",
+    "editor": "DenziCare Admin"
+  }
+}
