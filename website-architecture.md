@@ -428,9 +428,9 @@ Příklad:
   "name": "DenziCare - Centrum kostní denzitometrie",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Adresa 123",
-    "addressLocality": "Jihlava",
-    "postalCode": "58601",
+    "streetAddress": "Šimanov 118",
+    "addressLocality": "Větrný Jeníkov",
+    "postalCode": "58842",
     "addressCountry": "CZ"
   },
   "medicalSpecialty": "Bone Densitometry",
